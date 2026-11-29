@@ -33,3 +33,18 @@
 .research-summary .section-heading{margin-bottom:14px}
 .research-summary .section-lead{max-width:720px;margin:0}
 @media(max-width:1100px){.portrait-frame{width:145px;height:145px}}
+
+.publication-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4px 16px;
+  margin-top: 5px;
+  color: var(--accent);
+  font-size: 12px;
+}
+
+.publication-links a {
+  padding: 3px 0;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
